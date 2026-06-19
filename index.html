@@ -1,0 +1,49 @@
+import random
+
+PROMPT = {
+    "undangan_nikah": [
+        "Buatkan surat undangan pernikahan yang elegan, sopan, dan penuh rasa syukur dengan bahasa Indonesia yang formal. Sertakan pembuka, isi acara, ucapan terima kasih, serta doa untuk para tamu yang hadir.",
+        "Tuliskan contoh undangan pernikahan dengan gaya modern dan rapi. Gunakan kalimat yang hangat, mengundang keluarga, teman, dan kerabat untuk menghadiri acara pernikahan.",
+        "Buat teks undangan pernikahan yang berkesan dengan susunan kata yang indah, mulai dari salam pembuka, informasi mempelai, waktu dan tempat acara, hingga penutup."
+    ],
+
+    "izin_sekolah": [
+        "Buatkan surat izin tidak masuk sekolah dengan alasan yang sopan dan masuk akal. Gunakan bahasa resmi, sertakan permohonan maaf, harapan agar materi pelajaran dapat dikejar, serta penutup yang menghormati pihak sekolah.",
+        "Tuliskan surat izin untuk siswa yang berhalangan hadir di sekolah dengan format formal, bahasa santun, dan penjelasan yang jelas tanpa bertele-tele.",
+        "Buat surat izin tidak masuk sekolah yang profesional dan mudah dipahami, disertai ucapan terima kasih kepada guru atas pengertiannya."
+    ],
+
+    "izin_kerja": [
+        "Buatkan surat izin tidak masuk kerja yang formal dan sopan untuk disampaikan kepada atasan. Gunakan bahasa profesional, jelaskan alasan secara singkat, serta sertakan permohonan maaf atas ketidakhadiran.",
+        "Tuliskan contoh izin kerja yang baik dengan kalimat yang menghormati perusahaan, disertai harapan agar dapat kembali bekerja secepatnya.",
+        "Buat surat izin kerja dengan gaya resmi, ringkas, dan tetap menunjukkan tanggung jawab sebagai karyawan."
+    ],
+
+    "izin_kantor": [
+        "Tuliskan surat permohonan izin kepada kantor dengan bahasa Indonesia yang formal, rapi, dan profesional serta menunjukkan sikap hormat kepada pimpinan.",
+        "Buat contoh surat izin kantor yang sopan dengan penjelasan alasan, durasi izin, dan ucapan terima kasih atas pengertiannya.",
+        "Susun surat izin kantor yang singkat namun lengkap, menggunakan bahasa resmi dan mudah dipahami."
+    ],
+
+    "izin_ga_main": [
+        "Buatkan pesan santai namun sopan untuk memberi tahu teman bahwa hari ini tidak bisa ikut bermain karena ada keperluan lain. Gunakan bahasa yang ramah dan tidak menyinggung.",
+        "Tuliskan chat izin kepada teman karena tidak dapat ikut bermain hari ini, dengan alasan yang jelas dan nada yang akrab.",
+        "Buat pesan singkat yang terdengar natural untuk menolak ajakan bermain dengan cara yang baik dan tetap menjaga hubungan pertemanan."
+    ],
+
+    "izin_off": [
+        "Buatkan pesan pemberitahuan bahwa saya sedang off atau tidak dapat dihubungi sementara waktu dengan bahasa yang sopan, jelas, dan mudah dipahami.",
+        "Tuliskan status atau pesan bahwa saya sedang mengambil waktu istirahat dan akan merespons pesan setelah kembali aktif.",
+        "Buat pengumuman singkat namun profesional bahwa saya sedang off sementara dan akan kembali melayani atau membalas pesan setelah tersedia."
+    ]
+}
+
+def get_prompt(kategori):
+    daftar = PROMPT.get(kategori.lower())
+    if not daftar:
+        return "Kategori tidak ditemukan."
+    return random.choice(daftar)
+
+# Contoh penggunaan
+if __name__ == "__main__":
+    print(get_prompt("izin_sekolah"))
